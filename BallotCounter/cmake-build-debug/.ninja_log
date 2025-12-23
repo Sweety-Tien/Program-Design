@@ -1,0 +1,13 @@
+# ninja log v5
+0	105	6927055314755340	CMakeFiles/BallotCounter.dir/main.c.obj	b7d4d5bd5365f200
+107	282	6927055316445591	BallotCounter.exe	f74bd52e03a9089b
+2	77	6927057702845813	CMakeFiles/BallotCounter.dir/main.c.obj	b7d4d5bd5365f200
+77	231	6927057704243806	BallotCounter.exe	f74bd52e03a9089b
+2	78	6927057861282004	CMakeFiles/BallotCounter.dir/main.c.obj	b7d4d5bd5365f200
+78	216	6927057862602050	BallotCounter.exe	f74bd52e03a9089b
+2	113	6927058262180139	CMakeFiles/BallotCounter.dir/main.c.obj	b7d4d5bd5365f200
+114	315	6927058264075096	BallotCounter.exe	f74bd52e03a9089b
+2	97	6927058655395590	CMakeFiles/BallotCounter.dir/main.c.obj	b7d4d5bd5365f200
+98	194	6927058656316687	BallotCounter.exe	f74bd52e03a9089b
+3	148	6927074501618776	CMakeFiles/BallotCounter.dir/main.c.obj	b7d4d5bd5365f200
+149	288	6927074503003459	BallotCounter.exe	f74bd52e03a9089b

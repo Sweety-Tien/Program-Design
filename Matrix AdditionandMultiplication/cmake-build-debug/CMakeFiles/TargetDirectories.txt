@@ -1,0 +1,3 @@
+C:/Users/Miyuk/CLionProjects/Matrix AdditionandMultiplication/cmake-build-debug/CMakeFiles/Matrix_AdditionandMultiplication.dir
+C:/Users/Miyuk/CLionProjects/Matrix AdditionandMultiplication/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Miyuk/CLionProjects/Matrix AdditionandMultiplication/cmake-build-debug/CMakeFiles/rebuild_cache.dir

@@ -1,0 +1,3 @@
+C:/Users/Miyuk/CLionProjects/Dungeons & Dragons, Part V/cmake-build-debug/CMakeFiles/Dungeons___Dragons__Part_V.dir
+C:/Users/Miyuk/CLionProjects/Dungeons & Dragons, Part V/cmake-build-debug/CMakeFiles/edit_cache.dir
+C:/Users/Miyuk/CLionProjects/Dungeons & Dragons, Part V/cmake-build-debug/CMakeFiles/rebuild_cache.dir
